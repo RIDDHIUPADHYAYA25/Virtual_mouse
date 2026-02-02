@@ -47,7 +47,7 @@ Python 3.8 or above
 
 Clone the repository
 
-git clone https://github.com/your-username/virtual-mouse.git
+git clone https://github.com/riddhiupadhyaya25/virtual-mouse.git
 cd virtual-mouse
 
 
